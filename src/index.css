@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyan-50: #fefce8;
+  --color-cyan-100: #fef9c3;
+  --color-cyan-200: #fef08a;
+  --color-cyan-300: #fde047;
+  --color-cyan-400: #facc15;
+  --color-cyan-500: #eab308;
+  --color-cyan-600: #ca8a04;
+  --color-cyan-700: #a16207;
+  --color-cyan-800: #854d0e;
+  --color-cyan-900: #713f12;
+  --color-cyan-950: #422006;
+
+  --color-blue-50: #fffbeb;
+  --color-blue-100: #fef3c7;
+  --color-blue-200: #fde68a;
+  --color-blue-300: #fcd34d;
+  --color-blue-400: #fbbf24;
+  --color-blue-500: #f59e0b;
+  --color-blue-600: #d97706;
+  --color-blue-700: #b45309;
+  --color-blue-800: #92400e;
+  --color-blue-900: #78350f;
+  --color-blue-950: #451a03;
+}
+
+/* 
+ * Global Premium overrides for arbitrary background hexes 
+ * to rewrite navy #0B1528 and #070D19 to elegant warm oil-black/warm-bronze
+ */
+.bg-\[\#0B1528\] {
+  background-color: #0F0E0A !important; /* Deep charcoal black with gold undertone */
+}
+.bg-\[\#070D19\] {
+  background-color: #17150E !important; /* Contrast warm dark bronze-slate */
+}
+.bg-\[\#03060C\] {
+  background-color: #090805 !important; /* Deepest warm core dark color */
+}
+
+/* Gradient and border enhancements to match the warm golden yellow look */
+.from-blue-900 {
+  --tw-gradient-from: #2c1a04 !important;
+}
+.via-indigo-950 {
+  --tw-gradient-to: #422204 !important;
+}
+.to-blue-900 {
+  --tw-gradient-to: #2c1a04 !important;
+}
+.border-blue-900\/30 {
+  border-color: rgba(217, 119, 6, 0.2) !important;
+}
+.border-blue-900\/40 {
+  border-color: rgba(217, 119, 6, 0.25) !important;
+}
+.border-blue-950 {
+  border-color: rgba(217, 119, 6, 0.15) !important;
+}
+.bg-blue-950\/40 {
+  background-color: rgba(69, 26, 3, 0.4) !important;
+}
+.bg-blue-950\/60 {
+  background-color: rgba(69, 26, 3, 0.6) !important;
+}
+.bg-blue-950 {
+  background-color: #451a03 !important;
+}
+
+/* Ensure selected highlights transition nicely to black text for visibility */
+::selection {
+  background-color: #facc15 !important;
+  color: #000000 !important;
+}
+

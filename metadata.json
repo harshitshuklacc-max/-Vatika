@@ -1,0 +1,6 @@
+{
+  "name": "बालVatika",
+  "description": "Nurturing Young Minds For A Better Future - Complete Premium Educational Management Platform",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
